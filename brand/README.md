@@ -18,6 +18,7 @@ The H monogram combines two upright stems and a woven crossbar. Both ribbons use
 | White monogram on a navy square | `GitHub/HLE-GitHub-Square.png` |
 | Full colour on a transparent canvas | `GitHub/HLE-GitHub-Color.png` |
 | Colour on a navy disc | `GitHub/HLE-GitHub-Dark.png` |
+| Colour on a navy square (GitHub org avatar) | `GitHub/HLE-GitHub-Dark-Square.png` |
 
 The logos and standalone marks come in transparent SVG and PNG versions. The wordmark uses outlined Montserrat Bold. No fonts need to be installed. All GitHub avatars are 800 × 800 pixels.
 
