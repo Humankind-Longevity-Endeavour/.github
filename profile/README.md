@@ -1,4 +1,10 @@
-# Humankind Longevity Endeavour
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../brand/HLE-Logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../brand/HLE-Logo.svg">
+    <img alt="Humankind Longevity Endeavour" src="../brand/HLE-Logo.svg" width="520">
+  </picture>
+</p>
 
 An open, non-equity global initiative working to extend healthy human life and keep research results accessible to everyone.
 
@@ -19,7 +25,11 @@ Humankind Longevity Endeavour is starting step by step, in the open, with scient
 
 ## Public repositories
 
-- **[Humankind-Longevity-Endeavour-Atlas](https://github.com/Humankind-Longevity-Endeavour/Humankind-Longevity-Endeavour-Atlas)** (v0.1 specification in progress): an open, reproducible evidence atlas of completed human clinical trials in longevity and geroscience, built with Python, automated integrity gates, manual PubMed/Scholar verification, and a static TypeScript web view.
+- **[Humankind-Longevity-Endeavour-Atlas](https://github.com/Humankind-Longevity-Endeavour/Humankind-Longevity-Endeavour-Atlas)** (v0.1 specification locked): an open, reproducible evidence atlas of completed human clinical trials in longevity and geroscience, built with Python, automated integrity gates, manual PubMed/Scholar verification, and a static TypeScript web view.
+
+## Brand kit and assets
+
+Official logos, favicons, avatars, and brand colors (`#0E1F32`, `#12A4E3`, `#F69600`, `#06B883`) are published in **[brand/BRAND.md](https://github.com/Humankind-Longevity-Endeavour/.github/blob/main/brand/BRAND.md)**.
 
 ## Get involved
 
