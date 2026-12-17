@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../brand/HLE-Logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="../brand/HLE-Logo.svg">
-    <img alt="Humankind Longevity Endeavour" src="../brand/HLE-Logo.svg" width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="../brand/Logos/HLE-Logo-Dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../brand/Logos/HLE-Logo.svg">
+    <img alt="Humankind Longevity Endeavour" src="../brand/Logos/HLE-Logo.svg" width="520">
   </picture>
 </p>
 
@@ -29,7 +29,7 @@ Humankind Longevity Endeavour is starting step by step, in the open, with scient
 
 ## Brand kit and assets
 
-Official logos, favicons, avatars, and brand colors (`#0E1F32`, `#12A4E3`, `#F69600`, `#06B883`) are published in **[brand/BRAND.md](https://github.com/Humankind-Longevity-Endeavour/.github/blob/main/brand/BRAND.md)**.
+Official logos, monograms, GitHub avatars, favicons, and brand colours (`#0E1F32`, `#06B883`, `#12A4E3`, `#F69600`) are published in **[brand/README.md](https://github.com/Humankind-Longevity-Endeavour/.github/blob/main/brand/README.md)**.
 
 ## Get involved
 
